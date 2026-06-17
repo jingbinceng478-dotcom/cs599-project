@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+teach-agent/
+
+# Environment and secrets
+.env
+.env.*
+!docs/env.example
+
+# Test and tool caches
+.pytest_cache/
+.pytest_tmp/
+.mypy_cache/
+.ruff_cache/
+
+# Runtime data generated locally
+/data/
+src/data/app.db
+src/data/*.db
+src/data/chroma_db/
+
+# IDE and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

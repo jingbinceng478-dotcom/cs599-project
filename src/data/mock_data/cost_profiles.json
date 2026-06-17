@@ -1,0 +1,24 @@
+{
+  "low_budget": {
+    "hotel_per_night": 180,
+    "food_per_day": 80,
+    "local_transport_per_day": 35,
+    "ticket_per_day": 45,
+    "other_per_day": 30
+  },
+  "medium_budget": {
+    "hotel_per_night": 280,
+    "food_per_day": 130,
+    "local_transport_per_day": 55,
+    "ticket_per_day": 80,
+    "other_per_day": 50
+  },
+  "comfortable": {
+    "hotel_per_night": 450,
+    "food_per_day": 220,
+    "local_transport_per_day": 90,
+    "ticket_per_day": 140,
+    "other_per_day": 90
+  }
+}
+
